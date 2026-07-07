@@ -1,0 +1,183 @@
+:root {
+    --primary: #00A3E0; /* Rwanda blue */
+    --secondary: #034a05; /* Rwanda green */
+    --dark: #6c6262;
+    --light: #f4f7f6;
+}
+.search-container {
+    margin-top: 15px;
+    text-align: center;
+}
+
+#search-input {
+    width: 60%;
+    max-width: 400px;
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 2px solid #fff;
+    border-radius: 25px;
+    outline: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+#search-input:focus {
+    border-color: #ffca28; /* Changes border color when clicked */
+}
+.shortcuts-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+    overflow-x: auto;
+    white-space: nowrap;
+}
+
+.shortcut-btn {
+    background: rgba(142, 141, 141, 0.2);
+    color: rgb(223, 243, 5);
+    padding: 8px 16px;
+    border: 1px solid rgb(13, 13, 13);
+    border-radius: 20px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.shortcut-btn:hover {
+    background: white;
+    color: #6808f7;
+}
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: var(--light);
+    color: var(--dark);
+}
+
+header {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.container {
+    display: flex;
+    max-width: 1200px;
+    margin: 2rem auto;
+    gap: 2rem;
+    padding: 0 1rem;
+    align-items: flex-start; /* Keeps both panels aligned at the top */
+}
+
+.uni-list-section, .details-section {
+    flex: 1;
+    background: white;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.grid-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.uni-card {
+    border: 1px solid #ddd;
+    padding: 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.uni-card:hover {
+    border-color: var(--primary);
+    background-color: #f0f9ff;
+    transform: translateY(-2px);
+}
+
+/* FIX: Match your specific HTML initialization class */
+.details-section-hidden { 
+    display: none !important; 
+}
+
+/* FIX: Force display layout block when university data loads */
+.details-section.active { 
+    display: block !important; 
+}
+
+.info-card {
+    background: #e8f5e9;
+    padding: 1rem;
+    border-left: 5px solid var(--secondary);
+    margin: 1rem 0;
+    border-radius: 4px;
+}
+
+.faculty-list {
+    padding-left: 1.2rem;
+    line-height: 1.6;
+}
+
+.visit-btn {
+    display: inline-block;
+    background-color: var(--primary);
+    color: white;
+    padding: 0.8rem 1.5rem;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    margin-top: 1.5rem;
+}
+
+.visit-btn:hover { 
+    background-color: #012d3d; 
+}
+
+.back-btn { 
+    display: none; 
+}
+
+@media (max-width: 768px) {
+    .container { 
+        flex-direction: column; 
+    }
+    .back-btn {
+        display: block;
+        margin-bottom: 1rem;
+        padding: 0.5rem 1rem;
+        background: #b8b5b5;
+        border: none;
+        border-radius: 4px;
+        cursor: pointer;
+    }
+    .details-section.active {
+        position: fixed;
+        top: 0; left: 0; right: 0; bottom: 0;
+        z-index: 100;
+        overflow-y: auto;
+        border-radius: 0;
+    }
+}
+.site-footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 1px solid #e0e0e0;
+    color: #666666;
+    font-size: 14px;
+    width: 100%;
+}
+
+.site-footer a {
+    color: var(--primary, #007A4D);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.site-footer a:hover {
+    text-decoration: underline;
+}

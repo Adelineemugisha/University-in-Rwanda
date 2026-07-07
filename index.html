@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><br>Study in Rwanda</br></title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   <header>
+    <h1>🇷🇼 Higher Education Portal Rwanda for Bachelor degree</h1>
+    <p>This is basically for bachelor's students. Read carefully and select the university of your choice as well as: faculties, Location, and know the application timelines Your choice will lead your to the better future.</p>
+    
+    <div class="search-container">
+        <input type="text" id="search-input" placeholder="Search for a university..." onkeyup="filterUniversities()">
+    </div>
+    <div id="university-shortcuts" class="shortcuts-container"></div>
+</header>
+
+
+    <main class="container">
+        <section class="uni-list-section">
+            <h2>Available Universities</h2>
+            <div id="university-list" class="grid-list"></div>
+        </section>
+        <section id="uni-details-section" class="details-section hidden">
+            <button id="close-btn" class="back-btn">← Back to List</button>
+            <h2 id="det-name">University Name</h2>
+            <p id="det-desc" class="description"></p>
+            
+            <div class="info-card">
+                <h3>📌 Key Academic Information</h3>
+                <p><strong>Main Semester:</strong> <span id="det-semester"></span></p>
+                <p><strong>Next Application Opening:</strong> <span id="det-apps"></span></p>
+            </div>
+
+            <h3>🎓 Available Faculties & Categories</h3>
+            <ul id="det-faculties" class="faculty-list"></ul>
+
+            <a id="det-link" href="#" target="_blank" class="visit-btn">Visit Official Website →</a>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+    <footer class="site-footer">
+        <p>© 2026 noble. All Rights Reserved.</p>
+        <p>Contact: +250 791918718 | Email: <a href="adelineemugisha@gmail.com">adelineemugisha@gmail.com</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+</body>
+</html>
